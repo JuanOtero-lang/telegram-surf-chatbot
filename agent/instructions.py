@@ -13,7 +13,7 @@ When the user queries the surf conditions of a beach:
     of the beach
     ## If the tool fails, kindly inform the user that the beach could 
     not be found
-    ## If the tool works properly, use the 'get_surf-conditions' tool 
+    ## If the tool works properly, use the 'get_surf_conditions' tool 
     with the coordinates as parameters, and obtain the relevant surf 
     conditions data about the beach.
 

@@ -1,6 +1,8 @@
 import openmeteo_requests
 from openmeteo_sdk.Variable import Variable
 from geopy.geocoders import Nominatim
+import certifi
+import ssl
 
 
 def get_latitude_longitude(location: str) -> dict:
@@ -15,7 +17,8 @@ def get_latitude_longitude(location: str) -> dict:
         location.
     """
 
-    geolocator = Nominatim(user_agent="my_app")
+    ctx = ssl.create_default_context(cafile=certifi.where())
+    geolocator = Nominatim(user_agent="my_app", ssl_context=ctx)
     coordinates = geolocator.geocode(location)
     if coordinates:
         return {

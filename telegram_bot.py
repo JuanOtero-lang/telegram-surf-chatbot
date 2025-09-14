@@ -89,6 +89,6 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text(response)
 
 
-app = ApplicationBuilder().token("PLACE-YOUR-TELEGRAM-API-TOKEN-HERE").build()
+app = ApplicationBuilder().token("PLACE-YOUR-TELEGRAM-TOKEN-HERE").build()
 app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle_message))
 app.run_polling()

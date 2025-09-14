@@ -33,7 +33,7 @@ if __name__ == "__main__":
     APP_NAME = "surf_chatbot"
     USER_ID = "amateur_surfer"
     SESSION_ID = "1"
-    USER_MESSAGE = "Hello, I'm Juan."
+    USER_MESSAGE = "Hello, I'm planning to go to the beach of Razo, in Galicia'"
 
 
     agent = get_surf_agent(agent_name=APP_NAME)
